@@ -1,0 +1,13 @@
+<Solution>
+    <Folder Name="/common/">
+        <File Path="Directory.Build.props"/>
+        <File Path="Directory.Packages.props"/>
+        <File Path="README.md"/>
+    </Folder>
+    <Folder Name="/src/">
+        <Project Path="src\Workshop4\Workshop4.csproj"/>
+    </Folder>
+    <Folder Name="/tests/">
+        <Project Path="tests/Workshop4.Tests.Integration/Workshop4.Tests.Integration.csproj"/>
+    </Folder>
+</Solution>

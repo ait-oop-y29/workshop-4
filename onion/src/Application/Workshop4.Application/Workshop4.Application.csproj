@@ -1,0 +1,13 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+    <ItemGroup>
+        <ProjectReference Include="..\Workshop4.Application.Abstractions\Workshop4.Application.Abstractions.csproj" />
+        <ProjectReference Include="..\Workshop4.Application.Contracts\Workshop4.Application.Contracts.csproj" />
+        <ProjectReference Include="..\..\Domain\Workshop4.Domain\Workshop4.Domain.csproj" />
+    </ItemGroup>
+    <ItemGroup>
+      <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" />
+    </ItemGroup>
+    <ItemGroup>
+        <InternalsVisibleTo Include="Workshop4.Tests.Unit" />
+    </ItemGroup>
+</Project>
